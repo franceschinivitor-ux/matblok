@@ -1,16 +1,16 @@
 {
-  "slug": "mineblocks",
-  "title": "MineBlocks",
-  "author": "Vitor Hugo",
-  "authorClass": "9º ano",
+  "slug": "matblok",
+  "title": "MatBlok — Área e Perímetro",
+  "author": "Vitor Hugo Turini",
+  "authorClass": "9º ano C",
   "discipline": "Matemática",
-  "grades": ["9º ano"],
-  "tags": ["matemática", "área", "perímetro", "blocos", "geometria"],
-  "description": "Construa terrenos e cercados na grade de blocos para treinar área e perímetro na prática.",
-  "instructions": "Escolha o material, clique nos quadradinhos para colocar ou tirar blocos conforme o tamanho pedido e clique em Conferir Obra.",
-  "duration": "3 min",
+  "grades": ["6º", "7º", "8º", "9º"],
+  "tags": ["área", "perímetro", "geometria", "blocos", "matemática"],
+  "description": "Monte figuras com a área pedida em uma grade de blocos e calcule o perímetro para ganhar pontos.",
+  "instructions": "Clique nos blocos para montar uma figura com a área pedida. Depois digite o perímetro e confirme. Você tem 3 vidas e 10 rodadas.",
+  "duration": 4,
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-24"
+  "createdAt": "2026-12-01"
 }
